@@ -7,10 +7,10 @@ Projektet analyserar försäljningen per produktkategori, försäljningens utvec
 ## Miljö
 - Python version 3.14
 - SQL Server (AdventureWorks2025)
-- Bibliotek `pandas`, `matplotlib`, `sqlalchemny`, `pyodbc` (see `requirements.txt`)
+- Bibliotek `pandas`, `matplotlib`, `sqlalchemny`, `pyodbc`, `ipykernel` (see `requirements.txt`)
 
 ## Kör projektet
-- Se till att AdventureWorks2025 finns tillgänglig i SQL Server
-- Installera nödvändiga bibliotek: `pip install -r requirements.txt`
+- Installera Pythonpaketen: `pip install -r requirements.txt`
 - Öppna Jupyter Notebook `notebooks/analys.ipynb`
-- Konfigurera databasanslutningen och kör cellerna i ordning
+- Fyll i anslutningsuppgifterna i anslutningsinställnignarna i notebooken
+- Kör notebookens celler i ordning
